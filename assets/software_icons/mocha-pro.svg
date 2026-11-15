@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" id="Layer_2" data-name="Layer 2" viewBox="0 0 250 250" width="250" height="250">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #4c0b00;
+      }
+
+      .cls-2 {
+        fill: #7f7f7f;
+      }
+
+      .cls-3 {
+        fill: #db641e;
+      }
+    </style>
+  </defs>
+  <g id="Horizontal_Light">
+    <g id="MochaPro">
+      <polygon class="cls-1" points="237.43 236.79 107.5 250 82.1 250 13.85 236.79 13.85 13.21 237.43 13.21 237.43 236.79" />
+      <polygon class="cls-3" points="250 0 250 250 107.5 250 107.5 224.31 224.31 224.31 224.31 25.68 25.68 25.68 25.68 224.31 52.08 224.31 52.08 56.91 78.03 56.91 125.01 122.54 171.97 56.91 198.56 56.91 197.92 193.21 167.89 193.21 167.89 106.97 125.01 168.18 82.1 106.97 82.1 250 0 250 0 0 250 0" />
+      </g>
+  </g>
+</svg>

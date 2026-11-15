@@ -3,52 +3,167 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Davis Hardy</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Gilda+Display&display=swap" rel="stylesheet">
+  <meta name="description" content="Selected projects by Davis Hardy.">
+  <title>Davis Hardy — Projects</title>
+  <link rel="stylesheet" href="assets/theme.css">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/sidebar.js" defer></script>
+  <script src="assets/theme.js"></script>
   <style>
-    * { box-sizing: border-box; }
-
-    body {
-      min-height: 100vh;
-      margin: 0;
+    .project-grid {
       display: grid;
-      place-items: center;
-      font-family: "Gilda Display", serif;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 2.5rem var(--grid-gap);
+      margin: 0;
+      padding: 0;
+      list-style: none;
     }
-
-    .message-box {
-      padding: 2rem;
-      text-align: center;
+    .project-card {
+      display: block;
+      text-decoration: none;
     }
-
-    h1 {
-      margin: 0 0 1.5rem;
-      font-size: clamp(1.75rem, 5vw, 3rem);
+    .project-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      border-radius: 4px;
+      object-fit: cover;
+      background: var(--placeholder-color);
+    }
+    .project-card img[src$="project-placeholder.png"] {
+      filter: var(--placeholder-filter);
+    }
+    .project-card h2 {
+      margin: 0.75rem 0 0;
+      font-size: 14pt;
       font-weight: 400;
+      line-height: 1.4;
+      overflow-wrap: anywhere;
     }
-
-    nav {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 1.5rem;
+    .project-card:hover h2 {
+      text-decoration: underline;
+      text-underline-offset: 4px;
     }
-
-    a {
-      color: inherit;
+    @media (max-width: 1000px) {
+      .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 600px) {
+      .project-grid { grid-template-columns: minmax(0, 1fr); }
     }
   </style>
 </head>
 <body>
-  <main class="message-box">
-    <h1>Down for maintenance</h1>
-    <nav aria-label="Contact and social links">
-      <a href="https://www.linkedin.com/in/davishardy/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-      <a href="https://vimeo.com/davishardy" target="_blank" rel="noopener noreferrer">Vimeo</a>
-      <a href="mailto:davischardy@gmail.com" target="_blank" rel="noopener noreferrer">Email</a>
-    </nav>
+  <aside class="sidebar" data-sidebar aria-label="About Davis Hardy"></aside>
+
+  <main class="projects page-content" aria-label="Selected projects" tabindex="0">
+    <!-- Replace each image src with your PNG or GIF path, and update the title and href.
+         GIFs animate automatically in img elements; no autoplay attribute is needed.
+         The project page URLs below are scaffolding; those pages do not exist yet. -->
+    <ul class="project-grid">
+      <li>
+        <a class="project-card" href="projects/1x-gamma.html">
+          <img src="assets/images/project-placeholder.png" alt="" width="960" height="540">
+          <h2>1X Gamma</h2>
+        </a>
+      </li>
+      <li>
+        <a class="project-card" href="projects/1xneo.html">
+          <img src="assets/images/project-placeholder.png" alt="" width="960" height="540">
+          <h2>1X Neo</h2>
+        </a>
+      </li>
+      <li>
+        <a class="project-card" href="projects/fischer-rc4.html">
+          <img src="assets/images/project-placeholder.png" alt="" width="960" height="540">
+          <h2>Fischer RC4</h2>
+        </a>
+      </li>
+      <li>
+        <a class="project-card" href="projects/mill.html">
+          <img src="assets/images/project-placeholder.png" alt="" width="960" height="540">
+          <h2>Mill</h2>
+        </a>
+      </li>
+      <li>
+        <a class="project-card" href="projects/espn.html">
+          <img src="assets/images/project-placeholder.png" alt="" width="960" height="540">
+          <h2>ESPN</h2>
+        </a>
+      </li>
+      <li>
+        <a class="project-card" href="projects/comotion-2024.html">
+          <img src="assets/images/project-placeholder.png" alt="" width="960" height="540">
+          <h2>Comotion 2024</h2>
+        </a>
+      </li>
+      <li>
+        <a class="project-card" href="projects/comotion-2025.html">
+          <img src="assets/images/project-placeholder.png" alt="" width="960" height="540">
+          <h2>Comotion 2025</h2>
+        </a>
+      </li>
+      <li>
+        <a class="project-card" href="projects/startup-2024.html">
+          <img src="assets/images/project-placeholder.png" alt="" width="960" height="540">
+          <h2>Startup 2024</h2>
+        </a>
+      </li>
+      <li>
+        <a class="project-card" href="projects/startup-2025.html">
+          <img src="assets/images/project-placeholder.png" alt="" width="960" height="540">
+          <h2>Startup 2025</h2>
+        </a>
+      </li>
+      <li>
+        <a class="project-card" href="projects/hike-medical.html">
+          <img src="assets/images/project-placeholder.png" alt="" width="960" height="540">
+          <h2>Hike Medical</h2>
+        </a>
+      </li>
+      <li>
+        <a class="project-card" href="projects/harold-and-the-purple-crayon.html">
+          <img src="assets/images/project-placeholder.png" alt="" width="960" height="540">
+          <h2>Harold and The Purple Crayon</h2>
+        </a>
+      </li>
+      <li>
+        <a class="project-card" href="projects/pixar.html">
+          <img src="assets/images/project-placeholder.png" alt="" width="960" height="540">
+          <h2>Pixar</h2>
+        </a>
+      </li>
+      <li>
+        <a class="project-card" href="projects/carrona.html">
+          <img src="assets/images/project-placeholder.png" alt="" width="960" height="540">
+          <h2>Carrona</h2>
+        </a>
+      </li>
+      <li>
+        <a class="project-card" href="projects/swallow.html">
+          <img src="assets/images/project-placeholder.png" alt="" width="960" height="540">
+          <h2>Swallow</h2>
+        </a>
+      </li>
+      <li>
+        <a class="project-card" href="projects/the-sun-is-bad.html">
+          <img src="assets/images/project-placeholder.png" alt="" width="960" height="540">
+          <h2>The Sun Is Bad</h2>
+        </a>
+      </li>
+      <li>
+        <a class="project-card" href="projects/the-window.html">
+          <img src="assets/images/project-placeholder.png" alt="" width="960" height="540">
+          <h2>The Window</h2>
+        </a>
+      </li>
+      <li>
+        <a class="project-card" href="projects/time-flies.html">
+          <img src="assets/images/project-placeholder.png" alt="" width="960" height="540">
+          <h2>Time Flies</h2>
+        </a>
+      </li>
+    </ul>
   </main>
 </body>
 </html>

@@ -3,3 +3,12 @@ assets/img/.DS_Store
 assets/img/blog/.DS_Store
 assets/img/projects/.DS_Store
 .DS_Store
+
+# Generated software icon review sheets
+assets/software_icons/*review*.png
+
+# README.md files at any depth, regardless of letter case
+[Rr][Ee][Aa][Dd][Mm][Ee].[Mm][Dd]
+
+# Agent instructions at any depth, regardless of letter case
+[Aa][Gg][Ee][Nn][Tt][Ss].[Mm][Dd]

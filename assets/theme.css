@@ -1,0 +1,43 @@
+:root {
+  color-scheme: light;
+  --text-color: #202020;
+  --social-icon-color: #000;
+  --background-color: #fff;
+  --border-color: #e7e7e7;
+  --placeholder-color: #f0f0f0;
+  --placeholder-filter: none;
+  color: var(--text-color);
+  background: var(--background-color);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --text-color: #fff;
+    --social-icon-color: #fff;
+    --background-color: #000;
+    --border-color: #292929;
+    --placeholder-color: #1d1d1d;
+    --placeholder-filter: brightness(0.12);
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --text-color: #fff;
+  --social-icon-color: #fff;
+  --background-color: #000;
+  --border-color: #292929;
+  --placeholder-color: #1d1d1d;
+  --placeholder-filter: brightness(0.12);
+}
+
+.theme-toggle {
+  padding: 0;
+  border: 0;
+  color: inherit;
+  background: transparent;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
