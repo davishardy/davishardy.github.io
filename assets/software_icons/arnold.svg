@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="337.7664" height="310.76554" viewBox="0 0 337.7664 310.76554" version="1.1" id="svg28">
+  <defs id="defs3">
+    <style id="style1">.h{fill:none;}.i{fill:#fff;}.j{fill:#7dc6dd;}.k{fill:#36697f;}.l{fill:#37a5cc;}.m{clip-path:url(#f);}.n{clip-path:url(#e);}.o{clip-path:url(#g);}</style>
+  </defs>
+  <g id="g29" transform="scale(4)">
+    <g id="a">
+      <g id="g8">
+        <g id="g1" transform="translate(176.31466)" />
+      </g>
+    </g>
+    <g id="d">
+      <g clip-path="#e" id="g28">
+        <g id="g13" />
+        <g id="g14" />
+        <g id="g15" />
+        <g id="g16" />
+        <g id="g17" />
+        <g id="g18" />
+        <g id="g19" />
+        <g id="g20" />
+        <g id="g21" />
+        <g clip-path="#f" id="g22">
+          <path d="m 13.6308,0.7255 0.02,-0.0339 64.1293,14.1717 h 6.6615 V 77.6914 H 11.9881 c -2.513,0 -4.5502,-2.0372 -4.5502,-4.5502 v -6.1561 z" fill="#36697f" id="path21" />
+          <path d="M 78.2288,63.6907 H 13.6308 V 0.7255 l 0.0199,-0.0379 h 60.0279 c 2.513,0 4.5502,2.0372 4.5502,4.5502 z" fill="#37a5cc" id="path22" />
+          <path id="polygon22" style="fill:#7dc6dd" d="M 0,8.913 V 71.9161 L 13.6507,63.6907 V 0.6876 Z" />
+        </g>
+        <g clip-path="#g" id="g23" />
+        <g id="g24" />
+        <g id="g25" />
+        <g id="g26" />
+        <g id="g27" />
+      </g>
+    </g>
+  </g>
+  <path class="k" d="m 202.93883,171.61254 h -43.35602 l -8.05184,31.58797 H 115.60741 L 156.89885,58.680428 h 48.10453 l 43.5625,144.520082 H 211.8165 Z M 180.8479,82.419387 166.18944,144.76949 h 29.72985 z" id="path4-2" style="fill:#ffffff;stroke-width:0.362205" />
+  </svg>

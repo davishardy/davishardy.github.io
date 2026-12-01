@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ns1="http://www.inkscape.org/namespaces/inkscape" xmlns:ns2="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="200 -248 128 128"><title>Qt Designer</title><defs><clipPath clipPathUnits="userSpaceOnUse" id="clipPath4086">
+      <rect style="fill:none" y="-248" x="200" height="128" width="128" id="use4088" />
+    </clipPath>
+    <g id="qt-logo-appicon-128" transform="matrix(7.1111111,0,0,7.1111111,95.77778,-2454.6667)" ns1:label="#g3420">
+      <rect style="display:inline;fill:none" y="385.68747" x="16.34375" height="13.5" width="13.5" id="rect3865-7" />
+      <path ns2:nodetypes="ccccccc" ns1:connector-curvature="0" id="use7459-1-0-9-4-8-8-5" d="m 16.34375,397.5 11.53125,0 1.96875,-1.96875 0,-8.15625 -11.53125,0 -1.96875,1.96875 z" style="fill:#41cd52" />
+      <path id="path4480-74" d="m 21.368288,395.25771 c -0.888036,0 -1.509204,-0.2394 -1.858896,-0.71778 -0.34968,-0.4782 -0.52452,-1.23774 -0.52452,-2.26842 0,-1.03524 0.17946,-1.80366 0.53376,-2.3052 0.3543,-0.5016 0.975456,-0.75462 1.849692,-0.75462 0.878832,0 1.495398,0.2484 1.84509,0.75 0.3543,0.4968 0.52914,1.26534 0.52914,2.30526 0,0.68556 -0.07362,1.23768 -0.21624,1.65642 -0.14724,0.423 -0.3819,0.74538 -0.71319,0.96624 l 0.717786,1.15494 -0.878832,0.4092 -0.759204,-1.24692 c -0.11046,0.036 -0.2853,0.048 -0.52452,0.048 z m -1.108896,-1.32972 c 0.19326,0.3312 0.56592,0.5016 1.113498,0.5016 0.54756,0 0.915642,-0.1656 1.108896,-0.4926 0.18864,-0.327 0.2853,-0.88344 0.2853,-1.66104 0,-0.78222 -0.0966,-1.34814 -0.29448,-1.70244 -0.19782,-0.354 -0.56136,-0.5292 -1.099692,-0.5292 -0.53376,0 -0.901842,0.1746 -1.104294,0.5292 -0.19788,0.3546 -0.2991,0.91566 -0.2991,1.69326 0,0.77298 0.0966,1.32972 0.28986,1.66104 z" class="st1" ns1:connector-curvature="0" style="display:inline;fill:#ffffff" />
+      <path ns2:nodetypes="csscccssscccccccccc" id="path4482-05" d="m 25.859084,391.57677 0,1.8819 c 0,0.3498 0.0276,0.5796 0.07824,0.69474 0.0504,0.1152 0.18402,0.1704 0.39108,0.1704 l 0.699384,-0.03 0.0414,0.74538 c -0.3819,0.0738 -0.671778,0.1104 -0.874236,0.1104 -0.48312,0 -0.814416,-0.1104 -0.993864,-0.3312 -0.17946,-0.2208 -0.27144,-0.63954 -0.27144,-1.2561 l 0,-1.98318 -0.648774,0 0,-0.79596 0.653376,0 0,-1.23774 0.924846,0 0,1.23774 1.177914,0 -6e-6,0.7914 z" class="st1" ns1:connector-curvature="0" style="display:inline;fill:#ffffff" />
+    </g>
+    <g id="designer_pen" transform="translate(296.98485,-328.744)" ns1:label="#assistant_pen">
+      <rect y="853.36218" x="-148.98485" height="30" width="30" id="rect4308" style="fill:#cd9aa3;fill-opacity:1;stroke:none" />
+      <path id="path4291" transform="translate(0,-27.637817)" d="M -267,886.71875 -291,896 l 24,9.25 z" style="fill:#47484a;fill-opacity:1;stroke:none" ns1:connector-curvature="0" ns2:nodetypes="cccc" />
+      <path ns2:nodetypes="ccccc" ns1:connector-curvature="0" id="path4286" transform="translate(0,-27.637817)" d="M -242.48485,878.91307 -272,888.5625 l 0,14.84375 29.51515,9.60057 z" style="fill:#e1cab0;fill-opacity:1;stroke:none" />
+      <rect y="853.36218" x="-246" height="19.987" width="112" id="rect4296" style="fill:#f7ec07;fill-opacity:1;stroke:none" />
+      <rect style="fill:#f7aa03;fill-opacity:1;stroke:none" id="rect4298" width="112" height="20" x="-246" y="863.36218" />
+      <rect style="fill:#fbcb00;fill-opacity:1;stroke:none" id="rect4300" width="112" height="10" x="-246" y="863.36218" />
+      <rect style="fill:#e4e6e7;fill-opacity:1;stroke:none" id="rect4302" width="16" height="10" x="-149" y="853.36218" />
+      <rect y="873.36218" x="-149" height="10" width="16" id="rect4304" style="fill:#aeb1b3;fill-opacity:1;stroke:none" />
+      <rect y="863.36218" x="-149" height="10" width="16" id="rect4306" style="fill:#c8c9c9;fill-opacity:1;stroke:none" />
+      <path style="font-size:medium;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:start;text-decoration:none;line-height:normal;letter-spacing:normal;word-spacing:normal;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;baseline-shift:baseline;color:#000000;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:4;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Sans;-inkscape-font-specification:Sans" d="m -292.6875,866.5 c -0.75944,0.28213 -1.30365,1.06485 -1.30365,1.875 0,0.81015 0.54421,1.59287 1.30365,1.875 l 46,17 c 0.21949,0.0815 0.45338,0.11118 0.6875,0.11218 l 129,0 c 1,0 2,-1 2,-2 l 0,-34 c 0,-1 -1,-2 -2,-2 l -128.9688,-0.0809 c -0.25675,0.005 -0.42215,0.017 -0.57042,0.071 z M -119,853.36218 l 0,30 -127,0 -40,-15 40,-15 z" id="path3516" ns1:connector-curvature="0" ns2:nodetypes="cscccccccccccccccc" />
+    </g>
+    </defs><g id="designer_icon_128x128" clip-path="url(#clipPath4086)" ns1:export-xdpi="90" ns1:export-ydpi="90">
+      <use height="1080" width="1920" transform="translate(4,-520)" id="use4396" xlink:href="#qt-logo-appicon-128" y="0" x="0" />
+      <rect style="fill:none" y="-248" x="200" height="128" width="128" id="use4398" />
+      <use x="0" y="0" xlink:href="#designer_pen" id="use4408-79" width="1" height="1" transform="matrix(0.32694672,-0.32336336,0.32694672,0.32336336,83.761839,-302.40583)" ns1:export-xdpi="90" ns1:export-ydpi="90" />
+    </g>
+    </svg>

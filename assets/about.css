@@ -1,0 +1,26 @@
+.about-page { padding: 0; }
+.about-content { width: 75%; margin-inline: auto; padding-block: clamp(3rem, 6vw, 6rem); }
+.about-intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 4rem); align-items: start; }
+.about-portrait { display: block; width: 100%; height: auto; border-radius: 4px; }
+.about-copy h1 { margin: 0 0 1.25rem; font-size: 40pt; font-weight: 400; line-height: 1.05; }
+.about-copy p { margin: 0; line-height: 1.75; }
+.experience { margin-top: clamp(4rem, 8vw, 7rem); }
+.experience-header { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.experience-header h2 { font-size: 2.5rem; font-weight: 400; margin: 0; }
+.experience-header p { font-size: 0.75rem; margin: 0; }
+.timeline-scroll { overflow-x: auto; overscroll-behavior-x: contain; margin-top: 1.5rem; padding-bottom: 1rem; }
+.timeline-scroll:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.timeline { position: relative; height: calc(var(--axis-top) + 5rem); --month-width: 24px; }
+.timeline-track { position: absolute; top: var(--axis-top); left: 0; right: 0; height: 1px; background: var(--text-color); opacity: .35; }
+.timeline-ticks { position: absolute; top: var(--axis-top); left: 0; display: flex; }
+.timeline-tick { position: relative; flex: 0 0 var(--month-width); height: 1.25rem; border-left: 1px solid var(--text-color); }
+.timeline-tick:not(.year) { height: .55rem; opacity: .5; }
+.timeline-year { position: absolute; top: 1.5rem; left: 0; font-size: .8rem; font-family: var(--font-body); }
+.timeline-entry { position: absolute; height: 1.8rem; border-bottom: 3px solid var(--entry-color); }
+.timeline-entry-label { position: absolute; left: 0; bottom: .3rem; font-size: .875rem; font-weight: 600; line-height: 1.1; font-family: var(--font-body); color: var(--text-color); white-space: nowrap; }
+.timeline-milestone { border-bottom: 0; }
+.timeline-milestone::after { content: ""; position: absolute; left: 0; bottom: 0; width: .7rem; height: .7rem; border-radius: 50%; background: var(--entry-color); transform: translate(-50%, 25%); }
+.timeline-milestone-first::after { transform: translate(0, 25%); }
+.timeline-milestone .timeline-entry-label { left: .85rem; bottom: 0; transform: translateY(25%); }
+@media (max-width: 1000px) { .about-content { width: 85%; } }
+@media (max-width: 600px) { .about-content { width: calc(100% - 2rem); } .about-intro { grid-template-columns: 1fr; } .about-copy h1 { font-size: 40pt; } }
