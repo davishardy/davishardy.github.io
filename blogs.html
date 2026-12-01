@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Writing by Davis Hardy.">
+  <title>Davis Hardy — Blog</title>
+  <link rel="stylesheet" href="assets/theme.css">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/sidebar.js" defer></script>
+  <script src="assets/theme.js"></script>
+  <style>
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 2.5rem var(--grid-gap);
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .blog-card { display: block; text-decoration: none; }
+    .blog-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      border-radius: 4px;
+      object-fit: cover;
+      background: var(--placeholder-color);
+    }
+    .blog-card img[src$="project-placeholder.png"] { filter: var(--placeholder-filter); }
+    .blog-card h2 {
+      margin: 0.75rem 0 0;
+      font-size: 18pt;
+      font-weight: 400;
+      line-height: 1.35;
+      overflow-wrap: anywhere;
+    }
+    .blog-card:hover h2 { text-decoration: underline; text-underline-offset: 4px; }
+    @media (max-width: 600px) {
+      .blog-grid { grid-template-columns: minmax(0, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <aside class="sidebar" data-sidebar aria-label="About Davis Hardy"></aside>
+
+  <main class="page-content" aria-label="Blog posts" tabindex="0">
+    <ul class="blog-grid">
+      <li>
+        <a class="blog-card" href="#">
+          <img src="assets/images/project-placeholder.png" alt="" width="960" height="540">
+          <h2>Blog post title</h2>
+        </a>
+      </li>
+      <li>
+        <a class="blog-card" href="#">
+          <img src="assets/images/project-placeholder.png" alt="" width="960" height="540">
+          <h2>Blog post title</h2>
+        </a>
+      </li>
+    </ul>
+  </main>
+</body>
+</html>

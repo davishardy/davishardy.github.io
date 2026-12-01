@@ -10,13 +10,12 @@
         <nav aria-label="Portfolio links">
           <a href="${new URL('reels.html', root).href}">Reels</a>
           <a href="${new URL('experiments.html', root).href}">Experiments</a>
-          <a href="${new URL('blog.html', root).href}">Blog</a>
+          <a href="${new URL('blogs.html', root).href}">Blog</a>
           <a href="${new URL('about.html', root).href}">About</a>
         </nav>
       </div>
       <div class="sidebar-footer">
         <button class="theme-toggle" type="button" hidden>Dark mode</button>
-        <h2 class="contact-heading">Contact</h2>
         <nav class="social-links" aria-label="Contact and social links">
           <a href="https://www.instagram.com/davishardy.fx/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
             ${icons.instagram}
